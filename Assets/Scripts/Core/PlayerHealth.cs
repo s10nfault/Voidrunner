@@ -82,5 +82,12 @@ namespace Core
             
             gameOverEventSO?.Invoke();
         }
+        
+        private void OnGUI()
+        {
+            var labelStyle = new GUIStyle
+                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.white } };
+            GUI.Label(new Rect(10, 40, 100, 20), $"Health: {playerCurrentHealthSO.CurrentHealth:F2}", labelStyle);
+        }
     }
 }

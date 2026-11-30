@@ -6,11 +6,11 @@ namespace Core
     [RequireComponent(typeof(Rigidbody2D))]
     public class PlayerVelocityBroadcaster : MonoBehaviour
     {
-        [Header("Player Velocity Data")]
-        [SerializeField] private PlayerVelocitySO playerVelocitySO;
+        [Header("Player Velocity Data")] [SerializeField]
+        private PlayerVelocitySO playerVelocitySO;
 
         private Rigidbody2D _rigidbody2D;
-        
+
         private void Awake()
         {
             _rigidbody2D = GetComponent<Rigidbody2D>();
@@ -23,9 +23,8 @@ namespace Core
             {
                 Debug.LogError("PlayerVelocitySO is not assigned in the inspector.");
             }
-            
         }
-        
+
         private void FixedUpdate()
         {
             if (!playerVelocitySO)
@@ -36,7 +35,9 @@ namespace Core
 
         private void OnGUI()
         {
-            GUI.Label(new Rect(10, 10, 100, 20), playerVelocitySO.velocity.magnitude.ToString());
+            var labelStyle = new GUIStyle
+                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.white } };
+            GUI.Label(new Rect(10, 10, 100, 20), $"Velocity: {playerVelocitySO.velocity.magnitude:F2}", labelStyle);
         }
     }
 }
