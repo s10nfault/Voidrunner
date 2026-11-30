@@ -3,44 +3,52 @@ using UnityEngine;
 
 namespace Core
 {
-    [RequireComponent(typeof(Rigidbody2D))]
+    [RequireComponent(typeof(Rigidbody2D), typeof(Collider2D))]
     public class Obstacle : MonoBehaviour
     {
-        [Header("Receive Player Velocity Data")] [SerializeField]
+        [Header("Receive Player Velocity Data")]
+        [SerializeField]
         private PlayerVelocitySO playerVelocitySO;
 
-        [Header("Settings")] [SerializeField]
-        private float blockedVelocityThreshold = 8f; // Threshold to consider the player as blocked
-        
+        [Header("Settings")]
+        [SerializeField]
+        private float blockedVelocityThreshold = 8f;
+
         private Rigidbody2D _rigidbody2D;
+        private Collider2D _collider2D;
+
+        private bool _isPlayerInside;
 
         private void Awake()
         {
             _rigidbody2D = GetComponent<Rigidbody2D>();
             _rigidbody2D.bodyType = RigidbodyType2D.Static;
-            _rigidbody2D.gravityScale = 0;
-            _rigidbody2D.constraints = RigidbodyConstraints2D.FreezeRotation;
-            _rigidbody2D.simulated = true;
+
+            _collider2D = GetComponent<Collider2D>();
+            _collider2D.isTrigger = false;
         }
 
-        private void Start()
-        {
-            if (playerVelocitySO == null)
-            {
-                Debug.LogError($"{nameof(playerVelocitySO)} is null");
-            }
-        }
-
-        private void Update()
+        private void FixedUpdate()
         {
             if (!playerVelocitySO)
-            {
                 return;
-            }
-            var isBlocked = playerVelocitySO.velocity.magnitude >= blockedVelocityThreshold;
 
-            // If player velocity bigger than the threshold, it will allow player to pass it.
-            _rigidbody2D.simulated = !isBlocked;
+            bool canPass = playerVelocitySO.velocity.magnitude
+                           >= blockedVelocityThreshold;
+
+            _collider2D.isTrigger = _isPlayerInside || canPass;
+        }
+
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            if (other.CompareTag("Player"))
+                _isPlayerInside = true;
+        }
+
+        private void OnTriggerExit2D(Collider2D other)
+        {
+            if (other.CompareTag("Player"))
+                _isPlayerInside = false;
         }
     }
 }

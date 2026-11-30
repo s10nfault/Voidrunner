@@ -26,13 +26,10 @@ namespace Core
             
         }
         
-        private void Update()
+        private void FixedUpdate()
         {
             if (!playerVelocitySO)
-            {
-                Debug.LogError("PlayerVelocitySO is not assigned in the inspector.");
                 return;
-            }
 
             playerVelocitySO.velocity = _rigidbody2D.linearVelocity;
         }
