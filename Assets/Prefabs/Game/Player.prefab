@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5521341126453650308}
   - component: {fileID: 8981556421335043305}
   - component: {fileID: 5680253179089062821}
+  - component: {fileID: 6886159230639689631}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -254,3 +255,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Core.PlayerVelocityBroadcaster
   playerVelocitySO: {fileID: 11400000, guid: 7cbfe239067c444cab68949271d5f676, type: 2}
+--- !u!114 &6886159230639689631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1917406048047456620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6da5448198bd4602bb7de58e67578b9d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Test.Core.PlayerDamageFlash
+  spriteRenderer: {fileID: 4311194543667929103}
+  damageColor: {r: 1, g: 0, b: 0, a: 1}
+  flashDuration: 0.15
+  playerDamageEventSO: {fileID: 11400000, guid: fd61be64a8ead4c66aa66ef94116d66c, type: 2}
