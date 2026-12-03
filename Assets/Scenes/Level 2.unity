@@ -251,7 +251,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6891619792169986038, guid: 7bf210ee9650a4f2a9d437abf0476cae, type: 3}
       propertyPath: nextLevelName
-      value: Level 3
+      value: Level 2-1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -562,7 +562,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4997551353384132812, guid: d6a25bd75be6f4f3bbc1946d22bd4098, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.73
+      value: -6.99
       objectReference: {fileID: 0}
     - target: {fileID: 4997551353384132812, guid: d6a25bd75be6f4f3bbc1946d22bd4098, type: 3}
       propertyPath: m_LocalPosition.y
