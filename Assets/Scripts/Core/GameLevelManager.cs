@@ -1,3 +1,4 @@
+using System;
 using EventSO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -95,6 +96,13 @@ namespace Core
                 _isTransitioning = false;
                 Debug.LogException(e, this);
             }
+        }
+
+        private void OnGUI()
+        {
+            var labelStyle = new GUIStyle
+                { fontStyle = FontStyle.Bold, fontSize = 50, normal = { textColor = Color.white } };
+            GUI.Label(new Rect(100, 100, 100, 50), $"{SceneManager.GetActiveScene().name}", labelStyle);
         }
     }
 }

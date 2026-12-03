@@ -36,7 +36,7 @@ namespace Core
         private void OnGUI()
         {
             var labelStyle = new GUIStyle
-                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.white } };
+                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.red } };
             GUI.Label(new Rect(10, 10, 100, 20), $"Velocity: {playerVelocitySO.velocity.magnitude:F2}", labelStyle);
         }
     }

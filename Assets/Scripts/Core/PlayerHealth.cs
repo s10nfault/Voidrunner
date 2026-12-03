@@ -86,7 +86,7 @@ namespace Core
         private void OnGUI()
         {
             var labelStyle = new GUIStyle
-                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.white } };
+                { fontStyle = FontStyle.Bold, fontSize = 30, normal = { textColor = Color.green } };
             GUI.Label(new Rect(10, 40, 100, 20), $"Health: {playerCurrentHealthSO.CurrentHealth:F2}", labelStyle);
         }
     }
