@@ -1,6 +1,4 @@
 using System;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 
 namespace Core
@@ -8,18 +6,26 @@ namespace Core
     [RequireComponent(typeof(Collider2D))]
     public class Button : MonoBehaviour
     {
-        [SerializeField] private List<BaseButtonTriggerableObject> buttons;
-        
+        private Action _action;
         private bool _isPressed;
 
-        private void OnTriggerEnter(Collider other)
+        public event Action OnPressed
         {
-            if (other.CompareTag("Player"))
-            {
-                _isPressed = true;
-            }
+            add => _action += value;
+            remove => _action -= value;
         }
-        
-        
+
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            if (!other.CompareTag("Player")) return;
+            
+            // if (!_isPressed) return;
+            
+            Debug.Log($"Button {name} pressed");
+            
+            _action.Invoke();
+                
+            _isPressed = true;
+        }
     }
 }
