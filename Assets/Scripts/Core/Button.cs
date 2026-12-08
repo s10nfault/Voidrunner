@@ -15,17 +15,24 @@ namespace Core
             remove => _action -= value;
         }
 
+        private void Start()
+        {
+            _isPressed = false;
+        }
+
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (!other.CompareTag("Player")) return;
-            
-            // if (!_isPressed) return;
-            
-            Debug.Log($"Button {name} pressed");
-            
-            _action.Invoke();
-                
-            _isPressed = true;
+            if (other.CompareTag("Player"))
+            {
+                if (_isPressed)
+                {
+                    return;
+                }
+
+                _action.Invoke();
+
+                _isPressed = true;
+            }
         }
     }
 }
