@@ -312,7 +312,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6891619792169986038, guid: 7bf210ee9650a4f2a9d437abf0476cae, type: 3}
       propertyPath: nextLevelName
-      value: Level 3
+      value: Level 2-3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
