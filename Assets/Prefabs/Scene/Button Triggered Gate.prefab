@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 261330526854578838}
   - component: {fileID: 3291143316376121739}
   - component: {fileID: 3831028505920540321}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Button Triggered Gate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
