@@ -169,7 +169,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Core.EnemyTrigger
   damageAmount: 1
-  damageInterval: 1
+  damageInterval: 0.3
   playerDamageEventSO: {fileID: 11400000, guid: fd61be64a8ead4c66aa66ef94116d66c, type: 2}
   playerVelocitySO: {fileID: 11400000, guid: 7cbfe239067c444cab68949271d5f676, type: 2}
   defeatedVelocity: 5

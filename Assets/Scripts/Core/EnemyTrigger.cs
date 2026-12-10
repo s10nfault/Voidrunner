@@ -73,12 +73,11 @@ namespace Core
                 playerDamageEventSO?.Invoke(damageAmount > 0 ? damageAmount : 1);
 
                 _lastDamageTime = Time.time;
-            }
 
-
-            if (playerVelocitySO.velocity.magnitude >= defeatedVelocity)
-            {
-                EnemyDefeated();
+                if (playerVelocitySO.velocity.magnitude >= defeatedVelocity)
+                {
+                    EnemyDefeated();
+                }
             }
         }
 

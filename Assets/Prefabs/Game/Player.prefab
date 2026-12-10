@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5521341126453650308}
   - component: {fileID: 8981556421335043305}
   - component: {fileID: 5680253179089062821}
+  - component: {fileID: 6886159230639689631}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -89,7 +90,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.4438857, g: 0.69435674, b: 0.990566, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -167,9 +168,9 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!114 &421071400416415704
 MonoBehaviour:
@@ -207,8 +208,6 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
-  groundCheckSize: {x: 0.9, y: 0.1}
-  groundCheckOffset: {x: 0, y: -0.5}
   isPlayerGrounded: {fileID: 11400000, guid: 06ebc29e6755f4c4bbef0c0b91dd0a75, type: 2}
 --- !u!114 &5521341126453650308
 MonoBehaviour:
@@ -239,7 +238,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c02265b048c74cf6955beac14c3de91e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Core.PlayerHealth
-  playerMaxHealthSO: {fileID: 11400000, guid: 06be263b8b4514e78949ac03ef6ac4f2, type: 2}
   playerCurrentHealthSO: {fileID: 11400000, guid: 098a9da301e274741b8c9e9d7c14ee58, type: 2}
   gameOverEventSO: {fileID: 11400000, guid: 9d1b00d58dc194694a2625f1f182809b, type: 2}
   playerDeathEventSO: {fileID: 11400000, guid: 5b60651601ba84c2ab782ae430a56b9c, type: 2}
@@ -257,3 +255,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Core.PlayerVelocityBroadcaster
   playerVelocitySO: {fileID: 11400000, guid: 7cbfe239067c444cab68949271d5f676, type: 2}
+--- !u!114 &6886159230639689631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1917406048047456620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6da5448198bd4602bb7de58e67578b9d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Test.Core.PlayerDamageFlash
+  spriteRenderer: {fileID: 4311194543667929103}
+  damageColor: {r: 1, g: 0, b: 0, a: 1}
+  flashDuration: 0.15
+  playerDamageEventSO: {fileID: 11400000, guid: fd61be64a8ead4c66aa66ef94116d66c, type: 2}

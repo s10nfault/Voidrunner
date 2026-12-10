@@ -14,6 +14,57 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Test/ScenesTransition/2.unity
     guid: d6f5ac1f5f7f44d1fa33d5dfb0ef79c6
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: 6e425c6b38f2749118a2cfe6ecad7b0c
+  - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: 70f20dad5f48448a28fce260498cc985
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: 8c5ec98049d924e1db312e59e3393d30
+  - enabled: 1
+    path: Assets/Scenes/Level 4.unity
+    guid: 8a1c2b30911474605b9fea741cf357ff
+  - enabled: 1
+    path: Assets/Scenes/Level 5.unity
+    guid: 3937508561ca44409b9df88375415c47
+  - enabled: 1
+    path: Assets/Scenes/Level 6.unity
+    guid: 3b6dd36ff925c4a34acdb08e999f8d19
+  - enabled: 1
+    path: Assets/Scenes/Level 0.unity
+    guid: 7d028bb4bfd9640e393d1e4555d67b8d
+  - enabled: 1
+    path: Assets/Scenes/Level 2-1.unity
+    guid: db80d46cac799486084dedad1f065903
+  - enabled: 1
+    path: Assets/Scenes/Level 2-2.unity
+    guid: f7971cf47f2ae4088bbd0f0687bf509e
+  - enabled: 1
+    path: Assets/Scenes/Level 1-1.unity
+    guid: 2a04bbc4914f04cd3bc17581a20fc5e4
+  - enabled: 1
+    path: Assets/Scenes/Level 1-2.unity
+    guid: 190086a01adc640e8af5a6be680049d6
+  - enabled: 1
+    path: Assets/Scenes/Level 0-1.unity
+    guid: e5536f4b89c4843cfa66e96adb657494
+  - enabled: 1
+    path: Assets/Scenes/Level 2-3.unity
+    guid: 590571988f54c48af84df599dd55e9d2
+  - enabled: 1
+    path: Assets/Scenes/Level 2-4.unity
+    guid: cddd345e0f9e241b191f09493efeaf32
+  - enabled: 1
+    path: Assets/Scenes/Level 3-1.unity
+    guid: 9d51b02acc7d6454fbec6635ff96d12f
+  - enabled: 1
+    path: Assets/Scenes/Level 3-2.unity
+    guid: 5fddb65b822bc41a4b76805916aa328d
+  - enabled: 1
+    path: Assets/Scenes/Level 7.unity
+    guid: fc9ff479b682143c3a61182e03025546
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
