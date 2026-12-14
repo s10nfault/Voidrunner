@@ -2,7 +2,7 @@ using System.Collections;
 using Boringnist.Voidrunner.EventSO;
 using UnityEngine;
 
-namespace Test.Core
+namespace Boringnist.Prototypes.Prototype01
 {
     public class PlayerDamageFlash : MonoBehaviour
     {

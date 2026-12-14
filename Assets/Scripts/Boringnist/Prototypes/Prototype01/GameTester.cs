@@ -1,9 +1,9 @@
 using Boringnist.Voidrunner.EventSO;
 using UnityEngine;
 
-namespace Test.Core
+namespace Boringnist.Prototypes.Prototype01
 {
-    public class TempGameTester : MonoBehaviour
+    public class GameTester : MonoBehaviour
     {
         [Header("Received Events")] [SerializeField]
         private VoidEventSO gameOverEvent;

@@ -2,7 +2,7 @@ using Boringnist.Voidrunner.EventSO;
 using Boringnist.Voidrunner.Runtime.Core;
 using UnityEngine;
 
-namespace Test.Core
+namespace Boringnist.Prototypes.Prototype01
 {
     public class GameStateLogger : MonoBehaviour
     {
