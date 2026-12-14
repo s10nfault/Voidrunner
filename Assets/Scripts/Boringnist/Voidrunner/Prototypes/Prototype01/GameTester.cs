@@ -1,7 +1,7 @@
 using Boringnist.Voidrunner.EventSO;
 using UnityEngine;
 
-namespace Boringnist.Prototypes.Prototype01
+namespace Boringnist.Voidrunner.Prototypes.Prototype01
 {
     public class GameTester : MonoBehaviour
     {
