@@ -10,8 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7143477722681638317}
   - component: {fileID: 7825686880540792684}
-  - component: {fileID: 1773567307803908922}
-  - component: {fileID: 7612870366761716204}
+  - component: {fileID: 4141679452302979385}
   m_Layer: 0
   m_Name: Border Detector
   m_TagString: Untagged
@@ -80,7 +79,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 19.428564, y: 14.535057}
   m_EdgeRadius: 0
---- !u!114 &1773567307803908922
+--- !u!114 &4141679452302979385
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -91,18 +90,5 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3d6f53bd7df8454bbef421e1f2e93dea, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Core.OnPlayerExitBorderDetector
+  m_EditorClassIdentifier: Assembly-CSharp::Boringnist.Voidrunner.Runtime.Scene.OnPlayerExitBorderDetector
   onPlayerExitBorder: {fileID: 11400000, guid: 5b60651601ba84c2ab782ae430a56b9c, type: 2}
---- !u!114 &7612870366761716204
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 328243118685255489}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 77637ca4826947dabf4ab71eb24d6348, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Test.Core.EventSOReceiver
-  eventSO: {fileID: 11400000, guid: 9461482b68b454863a2cc8d43b28ac72, type: 2}
